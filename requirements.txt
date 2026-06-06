@@ -1,0 +1,14 @@
+google-play-scraper
+pandas
+numpy
+matplotlib
+seaborn
+tensorflow
+transformers
+scikit-learn
+torch
+datasets
+gensim
+accelerate
+ipykernel
+jupyter
